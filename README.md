@@ -19,5 +19,5 @@ pip install -r requirements.txt
 Disponible dans le dossier `projet_final/`.
 
 ## 📌 Auteur
-Nom : _à compléter_  
+Nom : IMMOULA Sabri
 Date : Été 2025
